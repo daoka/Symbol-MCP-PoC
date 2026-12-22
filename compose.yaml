@@ -1,0 +1,15 @@
+services:
+  vault:
+    image: hashicorp/vault:2.2.2@sha256:dfa48c2fa2b0099ccb47681ec5c4804bf5aec9d6879ecfee07ad4b92a5427ad6
+    command: server
+    ports:
+      - "127.0.0.1:8200:8200"
+    cap_add: [IPC_LOCK]
+    environment:
+      VAULT_ADDR: http://127.0.0.1:8200
+      VAULT_LOCAL_CONFIG: >-
+        {"storage":{"file":{"path":"/vault/file"}},"listener":{"tcp":{"address":"0.0.0.0:8200","tls_disable":true}},"ui":false,"disable_mlock":false}
+    volumes:
+      - vault-data:/vault/file
+volumes:
+  vault-data:

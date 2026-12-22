@@ -1,0 +1,31 @@
+[project]
+name = "symbol-wallet-mcp"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "httpx==0.28.1",
+    "mcp==1.30.0",
+    "pydantic==2.14.4",
+    "PyYAML==6.0.5",
+    "symbol-sdk-python==3.3.3",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.14.14"]
+
+[project.scripts]
+symbol-wallet-mcp = "symbol_wallet.server:main"
+
+[build-system]
+requires = ["uv_build==0.11.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "symbol_wallet"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 105

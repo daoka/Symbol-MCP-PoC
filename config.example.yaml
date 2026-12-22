@@ -1,0 +1,11 @@
+network: testnet
+node_url: "https://401-sai-dual.symboltest.net:3001"
+vault:
+  key_name: symbol-agent
+  key_version: 1
+policy:
+  max_transfer_amount: 10000000
+  max_fee: 1000000
+  allow_namespace_alias: false
+  allowed_recipients:
+    - "<39-character Testnet address>"

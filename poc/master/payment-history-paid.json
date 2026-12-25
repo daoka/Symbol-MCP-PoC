@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "payments": [
+    {
+      "invoice_id": "INV-2026-001",
+      "purchase_order": "PO-2026-001",
+      "vendor_id": "VENDOR-001",
+      "amount_xym": "1.000000",
+      "status": "finalized",
+      "tx_hash": "ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABAB"
+    }
+  ]
+}

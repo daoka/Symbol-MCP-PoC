@@ -1,0 +1,13 @@
+{
+  "vendors": [
+    {
+      "vendor_id": "VENDOR-001",
+      "name": "Example Cloud Services",
+      "status": "active",
+      "network": "testnet",
+      "currency": "XYM",
+      "recipient": "TD6TLAMJMDD3DC3S6SNFLGH2T5YSUNKNWM7N4VY",
+      "auto_limit_xym": "5.000000"
+    }
+  ]
+}

@@ -321,6 +321,12 @@ async def mock_chain(config, transactions=None):
 
 @pytest.fixture
 async def transit(config):
+    async with mock_transit(config) as state:
+        yield state
+
+
+@asynccontextmanager
+async def mock_transit(config):
     import base64
 
     from symbolchain.CryptoTypes import PrivateKey

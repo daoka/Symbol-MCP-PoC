@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "uc02-offline": {
+      "command": "/absolute/path/SymbolMPCPoC/.venv/bin/python",
+      "args": [
+        "-IB",
+        "/absolute/path/SymbolMPCPoC/poc/mock/server.py",
+        "--scenario",
+        "normal"
+      ]
+    }
+  }
+}

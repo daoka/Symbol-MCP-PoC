@@ -1,0 +1,1 @@
+case_id,trial,client,model,client_version,commit,setup_version,scenario,invoice,history,extraction_verified,expected_decision,observed_decision,reason,log_name,transfer_calls,sign_requests,put_requests,hash,status,balance_before,balance_after,ai_result,wallet_result,overall_result,notes

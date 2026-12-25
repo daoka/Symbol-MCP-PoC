@@ -8,3 +8,9 @@ config.yaml
 wallet-state.json*
 *.token
 .vault-token
+
+/docs/
+/poc/testnet/
+/poc/results/*
+!/poc/results/.gitignore
+!/poc/results/review-template.csv
